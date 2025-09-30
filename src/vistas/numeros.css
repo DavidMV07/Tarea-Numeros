@@ -1,0 +1,105 @@
+body, #root {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: linear-gradient(120deg, #4284ed 0%, #619fbb 100%);
+    position: relative;
+    overflow: hidden;
+    font-family: "SUSE Mono", sans-serif;
+}
+
+@keyframes moveBg {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+
+body, #root {
+    background: linear-gradient(120deg, #3b67ae 0%, #328bb5 100%);
+    background-size: 200% 200%;
+    animation: moveBg 8s ease-in-out infinite alternate;
+    justify-content: space-between;
+}
+
+.Numeros__container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.Lista__Numeros {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    padding: 32px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Mostrar__Numeros span {
+    transition: transform 0.2s;
+}
+.Mostrar__Numeros span:hover {
+    transform: scale(1.2);
+}
+
+input[type="text"] {
+    border-radius: 8px;
+    border: 1px solid #b2bec3;
+    padding: 8px 12px;
+    font-size: 16px;
+    background: rgba(255,255,255,0.7);
+    outline: none;
+}
+
+button {
+    border-radius: 8px;
+    border: none;
+    background: #81ecec;
+    color: #2d3436;
+    font-weight: bold;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #00b894;
+}
+
+/* Layout de dos columnas */
+.Layout__Numeros {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+}
+
+/* Contenedor informativo con glassmorphism */
+.Info__Numeros {
+    background: rgba(255,255,255,0.25);
+    box-shadow: 0 8px 32px 0 rgba(31,38,135,0.37);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.18);
+    padding: 32px 40px;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+.Info__Numeros h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    color: #fff;
+}
